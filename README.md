@@ -4,7 +4,7 @@
 
 # Make the AI Judge Laugh: Office Jokes
 
-I hit reply-all to say 'please stop replying all', and now 400 people are agreeing with me.
+My calendar invited me to a meeting about meetings. I declined — and it rescheduled itself.
 
 Run: `node main.ts`
 

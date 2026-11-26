@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "I hit reply-all to say 'please stop replying all', and now 400 people are agreeing with me.";
+  "My calendar invited me to a meeting about meetings. I declined — and it rescheduled itself.";
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
